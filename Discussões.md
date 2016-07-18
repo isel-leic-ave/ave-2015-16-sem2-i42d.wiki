@@ -4,8 +4,8 @@
 
 Quarta-feira, 20-julho
 
-* 15:00, disponível
-* 16:00, disponível
+* 14:30, disponível
+* 15:30, disponível
 
 Sexta-feira, 22-julho
 
