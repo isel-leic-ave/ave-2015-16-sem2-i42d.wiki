@@ -4,7 +4,7 @@
 Quarta-feira, 20-julho
 
 * 14:30, disponível, G04
-* 15:30, disponível, colocar número de grupo ou de aluno
+* 15:30, disponível, G09
 
 Sexta-feira, 22-julho
 
