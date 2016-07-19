@@ -3,7 +3,7 @@
 
 Quarta-feira, 20-julho
 
-* 14:30, G04
+* 15:00, G04
 
 Quinta-feira, 21-julho
 * 14:30, G09
