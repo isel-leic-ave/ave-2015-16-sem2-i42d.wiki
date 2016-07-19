@@ -6,7 +6,7 @@ Quarta-feira, 20-julho
 * 15:00, G04
 
 Quinta-feira, 21-julho
-* 15:30, colocar número de grupo ou de aluno
+* 15:30, G11
 * 21:00, G09
 
 Sexta-feira, 22-julho
