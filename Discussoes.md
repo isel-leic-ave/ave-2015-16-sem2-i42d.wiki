@@ -3,13 +3,15 @@
 
 Quarta-feira, 20-julho
 
-* 14:30, disponível, G04
-* 15:30, disponível, G09
+* 14:30, G04
+
+Quinta-feira, 21-julho
+* 14:30, G09
 
 Sexta-feira, 22-julho
 
-* 10:00, disponível, colocar número de grupo ou de aluno
-* 11:00, disponível, colocar número de grupo ou de aluno
-* 14:00, disponível, colocar número de grupo ou de aluno
-* 15:00, disponível, colocar número de grupo ou de aluno
-* 16:00, disponível, colocar número de grupo ou de aluno
+* 10:00, colocar número de grupo ou de aluno
+* 11:00, colocar número de grupo ou de aluno
+* 14:00, colocar número de grupo ou de aluno
+* 15:00, colocar número de grupo ou de aluno
+* 16:00, colocar número de grupo ou de aluno
