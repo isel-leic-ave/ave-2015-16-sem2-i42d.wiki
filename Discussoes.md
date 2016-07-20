@@ -14,5 +14,5 @@ Sexta-feira, 22-julho
 * 10:00, colocar número de grupo ou de aluno
 * 11:00, Grupo 2
 * 14:00, colocar número de grupo ou de aluno
-* 15:00, colocar número de grupo ou de aluno
+* 15:00, Grupo 3
 * 16:00, colocar número de grupo ou de aluno
