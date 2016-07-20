@@ -16,3 +16,5 @@ Sexta-feira, 22-julho
 * 14:00, Grupo 8
 * 15:00, Grupo 3
 * 16:00, Grupo 13
+* 17:00, Grupo 14
+
